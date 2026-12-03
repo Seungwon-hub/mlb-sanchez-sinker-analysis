@@ -69,14 +69,6 @@ Baseball Savant CSV 설명에 따르면 2026년부터 `plate_x`·`plate_z`는 �
 - 시즌 결과를 본 뒤의 분석이므로, 같은 기준을 다른 투수·시즌에 적용해 확인해야 함
 - 함께 나타난 변화를 확인한 것이며 원인을 확정한 것은 아님
 
-## 재현 방법
-
-```bash
-pip install -r requirements.txt
-python src/fetch_data.py        # data/pitcher.csv 생성 (pybaseball, 투수 ID 650911)
-jupyter notebook notebooks/sanchez_sinker_analysis.ipynb
-```
-
 ## Tech
 
 Python · pandas · NumPy · matplotlib · pybaseball · Statcast
